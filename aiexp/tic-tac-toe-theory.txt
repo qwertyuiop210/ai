@@ -1,0 +1,18 @@
+Definition
+
+A rule-based AI uses predefined logical rules to decide moves instead of learning.
+
+Rules Used
+Win if possible
+Block opponent
+Take center
+Take corner
+Take any available space
+Advantages
+Simple and fast
+No training required
+Easy to understand
+Disadvantages
+Cannot learn or adapt
+Limited intelligence
+Can be beaten by optimal strategies
